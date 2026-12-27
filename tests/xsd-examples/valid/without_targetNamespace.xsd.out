@@ -15,6 +15,7 @@ type Name struct {
 // Element
 type Referencingthename struct {
 	XMLName xml.Name `xml:"referencingthename"`
+	Refs    string   `xml:"refs,attr"`
 	Name    string   `xml:"name"`
 }
 
