@@ -8,6 +8,7 @@
             <xs:sequence>
                 <xs:element ref="name"/>
             </xs:sequence>
+            <xs:attribute name="refs" type="xs:IDREFS" use="required"/>
         </xs:complexType>
     </xs:element>
 </xs:schema>

@@ -297,6 +297,7 @@ var staticTypes = map[string]staticType{
 	"boolean":            "bool",
 	"ID":                 "string",
 	"IDREF":              "string",
+	"IDREFS":             "string",
 	"positiveInteger":    "uint64",
 	"unsignedInt":        "uint64",
 	"gYear":              "string",
