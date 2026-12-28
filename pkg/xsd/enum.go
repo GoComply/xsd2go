@@ -15,6 +15,10 @@ type Enumeration struct {
 
 // Public Go Name of this struct item.
 func (e *Enumeration) GoName() string {
+	if e.Value == "" {
+		// Keep the constant distinct from both the type and the literal "empty".
+		return "_Empty"
+	}
 	return strcase.ToCamel(strings.ToLower(e.Value))
 }
 
